@@ -1004,3 +1004,7 @@ A few people have stepped him to help:
 - https://github.com/marcmerlin is no expert on the codebase but is willing to merge safe looking and well tested patches
 - https://github.com/board707 has provided valuable technical expertise on new panel types and chips as well as ABC mode 5 code for newer panels
 - https://github.com/ty-porter and https://github.com/chrisgilldc have provided python binding expertise and help
+
+As of 2026/12/11, I (marcmerlin), have added coderabbitai to help with review of 
+complex code. Please send PRs to https://github.com/marcmerlin/rpi-rgb-led-matrix/ 
+to allow coderabbit to see them and comment
